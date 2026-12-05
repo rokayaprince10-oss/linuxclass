@@ -1,0 +1,22 @@
+total 76
+-rw-r--r-- 1 926621446 domain users 3761 Dec  4 20:26 all_my_life.txt
+-rw-r--r-- 1 926621446 domain users 1794 Dec  4 20:26 anti-hero.txt
+-rw-r--r-- 1 926621446 domain users    0 Dec  4 20:29 barbie_error.log
+-rw-r--r-- 1 926621446 domain users   15 Dec  4 20:29 barbie_wc.txt
+-rw-r--r-- 1 926621446 domain users 2337 Dec  4 20:26 barbie_world.txt
+-rw-r--r-- 1 926621446 domain users 2638 Dec  4 20:26 calm_down.txt
+-rw-r--r-- 1 926621446 domain users 2026 Dec  4 20:26 cruel_summer.txt
+-rw-r--r-- 1 926621446 domain users 2477 Dec  4 20:26 fast_car.pdf
+-rw-r--r-- 1 926621446 domain users 1606 Dec  4 20:26 flowers.pdf
+-rw-r--r-- 1 926621446 domain users 1910 Dec  4 20:26 fukumean.pdf
+-rw-r--r-- 1 926621446 domain users 1843 Dec  4 20:26 hey_driver.pdf
+-rw-r--r-- 1 926621446 domain users  929 Dec  4 20:26 i_remember_everything.txt
+-rw-r--r-- 1 926621446 domain users    0 Dec  4 20:32 listing.txt
+-rw-r--r-- 1 926621446 domain users 1543 Dec  4 20:26 need_a_favor.txt
+-rw-r--r-- 1 926621446 domain users 3368 Dec  4 20:26 paint_the_town_red.txt
+-rw-r--r-- 1 926621446 domain users 1708 Dec  4 20:26 religiously.txt
+-rw-r--r-- 1 926621446 domain users 1648 Dec  4 20:26 rich_men_north_of_richmond
+-rw-r--r-- 1 926621446 domain users 2037 Dec  4 20:26 snooze
+-rw-r--r-- 1 926621446 domain users 2291 Dec  4 20:26 thinkin_bout_me
+-rw-r--r-- 1 926621446 domain users 1523 Dec  4 20:26 used_to_be_young
+-rw-r--r-- 1 926621446 domain users 1954 Dec  4 20:26 vampire
